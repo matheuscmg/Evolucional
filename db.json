@@ -1,0 +1,434 @@
+{
+  "degrees": [
+    {
+      "id": "1",
+      "name": "Ensino Fundamental"
+    },
+    {
+      "id": "2",
+      "name": "1° ano do ensino médio"
+    },
+    {
+      "id": "3",
+      "name": "2° ano ensino médio"
+    },
+    {
+      "id": "4",
+      "name": "3° ano do ensino médio"
+    },
+    {
+      "id": "5",
+      "name": "Cursinho"
+    },
+    {
+      "id": "8",
+      "name": "4º ano do ensino fundamental"
+    },
+    {
+      "id": "9",
+      "name": "5º ano do ensino fundamental"
+    },
+    {
+      "id": "10",
+      "name": "6º ano do ensino fundamental"
+    },
+    {
+      "id": "11",
+      "name": "7º ano do ensino fundamental"
+    },
+    {
+      "id": "12",
+      "name": "8º ano do ensino fundamental"
+    },
+    {
+      "id": "13",
+      "name": "9º ano do ensino fundamental"
+    },
+    {
+      "id": "6",
+      "name": "Estudo em casa"
+    },
+    {
+      "id": "7",
+      "name": "Outros"
+    }
+  ],
+  "classes": [
+    {
+      "id": "1",
+      "name": "A"
+    },
+    {
+      "id": "2",
+      "name": "B"
+    },
+    {
+      "id": "3",
+      "name": "C"
+    },
+    {
+      "id": "4",
+      "name": "D"
+    },
+    {
+      "id": "5",
+      "name": "E"
+    },
+    {
+      "id": "6",
+      "name": "F"
+    }
+  ],
+  "students": [
+    {
+      "id": "285",
+      "name": "Felipe Costa",
+      "ra": 239463,
+      "degreeId": 8,
+      "classId": 1
+    },
+    {
+      "id": "286",
+      "name": "Vitor Oliveira",
+      "ra": 632763,
+      "degreeId": 2,
+      "classId": 2
+    },
+    {
+      "id": "287",
+      "name": "Letícia Ribeiro",
+      "ra": 456003,
+      "degreeId": 12,
+      "classId": 2
+    },
+    {
+      "id": "288",
+      "name": "Ana Almeida",
+      "ra": 326063,
+      "degreeId": 11,
+      "classId": 5
+    },
+    {
+      "id": "289",
+      "name": "Carla Soares",
+      "ra": 974691,
+      "degreeId": 5,
+      "classId": 6
+    },
+    {
+      "id": "290",
+      "name": "Carla Vieira",
+      "ra": 253136,
+      "degreeId": 12,
+      "classId": 1
+    },
+    {
+      "id": "291",
+      "name": "Maria Almeida",
+      "ra": 378455,
+      "degreeId": 7,
+      "classId": 2
+    },
+    {
+      "id": "292",
+      "name": "André Carvalho",
+      "ra": 811025,
+      "degreeId": 3,
+      "classId": 4
+    },
+    {
+      "id": "293",
+      "name": "Diego Ribeiro",
+      "ra": 275525,
+      "degreeId": 3,
+      "classId": 6
+    },
+    {
+      "id": "294",
+      "name": "Isabela Lima",
+      "ra": 467764,
+      "degreeId": 8,
+      "classId": 1
+    },
+    {
+      "id": "295",
+      "name": "Pedro Fernandes",
+      "ra": 742058,
+      "degreeId": 7,
+      "classId": 3
+    },
+    {
+      "id": "296",
+      "name": "Valentina Ribeiro",
+      "ra": 976547,
+      "degreeId": 1,
+      "classId": 2
+    },
+    {
+      "id": "297",
+      "name": "Maria Ribeiro",
+      "ra": 278272,
+      "degreeId": 3,
+      "classId": 5
+    },
+    {
+      "id": "298",
+      "name": "Maria Lima",
+      "ra": 339666,
+      "degreeId": 2,
+      "classId": 6
+    },
+    {
+      "id": "299",
+      "name": "Julia Rodrigues",
+      "ra": 421280,
+      "degreeId": 1,
+      "classId": 3
+    },
+    {
+      "id": "300",
+      "name": "Camila Rodrigues",
+      "ra": 524964,
+      "degreeId": 3,
+      "classId": 1
+    },
+    {
+      "id": "301",
+      "name": "Carla Lopes",
+      "ra": 215901,
+      "degreeId": 7,
+      "classId": 6
+    },
+    {
+      "id": "302",
+      "name": "André Ferreira",
+      "ra": 307256,
+      "degreeId": 3,
+      "classId": 6
+    },
+    {
+      "id": "303",
+      "name": "Gabriel Gomes",
+      "ra": 192825,
+      "degreeId": 5,
+      "classId": 2
+    },
+    {
+      "id": "304",
+      "name": "Maria Lopes",
+      "ra": 370426,
+      "degreeId": 7,
+      "classId": 2
+    }
+  ],
+  "teachers": [
+    {
+      "id": "1",
+      "name": "Professor 1"
+    },
+    {
+      "id": "2",
+      "name": "Professor 2"
+    },
+    {
+      "id": "3",
+      "name": "Professor 3"
+    },
+    {
+      "id": "4",
+      "name": "Professor 4"
+    },
+    {
+      "id": "5",
+      "name": "Professor 5"
+    },
+    {
+      "id": "6",
+      "name": "Professor 6"
+    }
+  ],
+  "matters": [
+    {
+      "id": "1",
+      "name": "Matemática"
+    },
+    {
+      "id": "2",
+      "name": "Português"
+    },
+    {
+      "id": "3",
+      "name": "História"
+    },
+    {
+      "id": "4",
+      "name": "Geografia"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "1",
+      "teacherId": 1,
+      "matterId": 1,
+      "degrees": [
+        {
+          "degreeId": 1,
+          "classes": [
+            {
+              "classPosition": 1
+            },
+            {
+              "classPosition": 2
+            },
+            {
+              "classPosition": 3
+            }
+          ]
+        },
+        {
+          "degreeId": 2,
+          "classes": [
+            {
+              "classPosition": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "teacherId": 2,
+      "matterId": 2,
+      "degrees": [
+        {
+          "degreeId": 8,
+          "classes": [
+            {
+              "classPosition": 1
+            },
+            {
+              "classPosition": 2
+            }
+          ]
+        },
+        {
+          "degreeId": 9,
+          "classes": [
+            {
+              "classPosition": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "teacherId": 3,
+      "matterId": 3,
+      "degrees": [
+        {
+          "degreeId": 12,
+          "classes": [
+            {
+              "classId": 1
+            }
+          ]
+        },
+        {
+          "degreeId": 13,
+          "classes": [
+            {
+              "classId": 1
+            }
+          ]
+        },
+        {
+          "degreeId": 5,
+          "classes": [
+            {
+              "classId": 1
+            }
+          ]
+        },
+        {
+          "degreeId": 6,
+          "classes": [
+            {
+              "classId": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "teacherId": 4,
+      "matterId": 4,
+      "degrees": [
+        {
+          "degreeId": 1,
+          "classes": [
+            {
+              "classId": 1
+            }
+          ]
+        },
+        {
+          "degreeId": 2,
+          "classes": [
+            {
+              "classId": 1
+            }
+          ]
+        },
+        {
+          "degreeId": 3,
+          "classes": [
+            {
+              "classId": 1
+            }
+          ]
+        },
+        {
+          "degreeId": 4,
+          "classes": [
+            {
+              "classId": 1
+            }
+          ]
+        },
+        {
+          "degreeId": 5,
+          "classes": [
+            {
+              "classId": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "teacherId": 1,
+      "matterId": 1,
+      "degrees": [
+        {
+          "degreeId": 1,
+          "classes": [
+            {
+              "classId": "4"
+            }
+          ]
+        },
+        {
+          "degreeId": 2,
+          "classes": [
+            {
+              "classId": "4"
+            }
+          ]
+        }
+      ],
+      "id": "lRHgE6c"
+    }
+  ]
+}
